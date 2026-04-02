@@ -1,0 +1,5 @@
+﻿User-agent: *
+Allow: /
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Sitemap: https://aldebaranlabs.netlify.app/blog/sitemap.xml
