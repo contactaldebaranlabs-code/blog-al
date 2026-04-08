@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Blog Aldebaran Labs</title>
+        <link>https://blog-aldebaranlabs.netlify.app</link>
+        <description>Articles SEO, web design et conseils pour PME</description>
+        <language>fr-fr</language>
+        <lastBuildDate>Fri, 05 Apr 2026 15:30:00 GMT</lastBuildDate>
+        
+        <item>
+            <title>7 Erreurs Critiques à Éviter en Créant un Site Web [Guide 2026]</title>
+            <link>https://blog-aldebaranlabs.netlify.app/erreurs-site-web.html</link>
+            <guid isPermaLink="true">https://blog-aldebaranlabs.netlify.app/erreurs-site-web.html</guid>
+            <pubDate>Wed, 02 Apr 2026 10:00:00 GMT</pubDate>
+            <description>Découvrez les 7 erreurs critiques à éviter en créant un site web. Guide complet avec solutions pratiques pour PME et restaurants à Kinshasa.</description>
+            <content:encoded><![CDATA[
+                <p>7 Erreurs Critiques à Éviter en Créant un Site Web [Guide 2026]...</p>
+            ]]></content:encoded>
+            <category>Web Design</category>
+            <author>contact.aldebaranlabs@gmail.com</author>
+        </item>
+        <item>
+            <title>Créer un site pour votre restaurant à Kinshasa</title>
+            <link>https://blog-aldebaranlabs.netlify.app/article-restaurant-kinshasa.html</link>
+            <guid isPermaLink="true">https://blog-aldebaranlabs.netlify.app/article-restaurant-kinshasa.html</guid>
+            <pubDate>Wed, 02 Apr 2026 10:00:00 GMT</pubDate>
+            <description>Comment créer un site pour votre restaurant à Kinshasa.</description>
+            <content:encoded><![CDATA[
+                <p>Comment créer un site pour votre restaurant à Kinshasa...</p>
+            ]]></content:encoded>
+            <category>restaurant</category>
+            <author>contact.aldebaranlabs@gmail.com</author>
+        </item>
+        
+    </channel>
+</rss>

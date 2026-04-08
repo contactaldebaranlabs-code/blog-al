@@ -1,5 +1,10 @@
 ﻿User-agent: *
 Allow: /
-Disallow: /cgi-bin/
-Disallow: /tmp/
-Sitemap: https://aldebaranlabs.netlify.app/blog/sitemap.xml
+Disallow: /admin/
+Disallow: /analytics/
+
+Sitemap: https://blog-aldebaranlabs.netlify.app/sitemap.xml
+Sitemap: https://aldebaranlabs.netlify.app/sitemap.xml
+
+# Crawl-delay pour éviter surcharge
+Crawl-delay: 1

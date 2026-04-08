@@ -1,7 +1,43 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://blog-aldebaranlabs.netlify.app//</loc><priority>1.0</priority></url>
-  <url><loc>https://blog-aldebaranlabs.netlify.app/blog/article-restaurant-kinshasa.html</loc><priority>0.8</priority></url>
-  <url><loc>https://blog-aldebaranlabs.netlify.app/blog/article-1-erreurs.html</loc><priority>0.8</priority></url>
-  <url><loc>https://blog-aldebaranlabs.netlify.app/blog/article-2-agence.html</loc><priority>0.8</priority></url>
+﻿
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+    
+    <!-- Page index du blog -->
+    <url>
+        <loc>https://blog-aldebaranlabs.netlify.app/</loc>
+        <lastmod>2026-04-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- Article 1 -->
+    <url>
+        <loc>https://blog-aldebaranlabs.netlify.app/articles/erreurs-site-web/</loc>
+        <lastmod>2026-04-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://blog-aldebaranlabs.netlify.app/articles/erreurs-site-web/og-image.jpg</image:loc>
+            <image:title>7 erreurs critiques à éviter</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Article 2 -->
+    <url>
+        <loc>https://blog-aldebaranlabs.netlify.app/articles/choisir-agence-web/</loc>
+        <lastmod>2026-04-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Article 3 -->
+    <url>
+        <loc>https://blog-aldebaranlabs.netlify.app/articles/site-restaurant-kinshasa/</loc>
+        <lastmod>2026-04-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
 </urlset>
