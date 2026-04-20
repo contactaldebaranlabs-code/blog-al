@@ -666,3 +666,42 @@ footer { padding: 24px 20px; border-top: 1px solid var(--border); background: #f
         align-items: end;
     }
 }
+/* ===== NAVIGATION ENTRE ARTICLES ===== */
+.article-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0;
+    padding: 1.5rem 0;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    color: #0655d4;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-radius: 0.5rem;
+}
+
+.nav-link:hover {
+    background-color: #FBFDFF;
+    color: #020C78;
+}
+
+.nav-link.prev {
+    margin-right: auto;
+}
+
+.nav-link.next {
+    margin-left: auto;
+    flex-direction: row-reverse;
+}
+
+.nav-link i {
+    font-size: 1.2em;
+}
